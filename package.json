@@ -38,7 +38,8 @@
     "files": [
       "dist/**/*",
       "electron/**/*",
-      "package.json"
+      "package.json",
+      "!dist/fonts/licenses/**/*"
     ],
     "mac": {
       "target": [
@@ -66,6 +67,13 @@
       {
         "from": "licenses/rhwp-0.7.6-THIRD_PARTY_LICENSES.md",
         "to": "licenses/rhwp-0.7.6-THIRD_PARTY_LICENSES.md"
+      },
+      {
+        "from": "public/fonts/licenses",
+        "to": "licenses/fonts",
+        "filter": [
+          "**/*"
+        ]
       }
     ]
   }

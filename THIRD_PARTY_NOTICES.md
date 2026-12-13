@@ -23,5 +23,7 @@ attribution files. Do not remove those files from the runtime bundle.
 [The bundled font inventory](public/fonts/FONTS.md) identifies fonts and
 sources. Fonts have their own terms and are not licensed under HANPA's
 MIT license. The inventory does not replace the licensors' required
-notices. Verify the exact font files' permissions and notices before
-redistributing an installer.
+notices. Verified Cafe24 and Happiness Sans originals ship with their copyright
+notices and the full OFL 1.1 text in `licenses/fonts/` in the desktop app.
+[Font rights and upstream ZIP checksums](public/fonts/licenses/NOTICE.md)
+identify the six verified font files; other font provenance still requires review.
