@@ -38,7 +38,8 @@
     "files": [
       "dist/**/*",
       "electron/**/*",
-      "package.json"
+      "package.json",
+      "!dist/fonts/licenses/**/*"
     ],
     "mac": {
       "target": [
@@ -49,6 +50,31 @@
     },
     "directories": {
       "output": "dist_electron"
-    }
+    },
+    "extraResources": [
+      {
+        "from": "LICENSE",
+        "to": "licenses/HANPA-MIT.txt"
+      },
+      {
+        "from": "THIRD_PARTY_NOTICES.md",
+        "to": "licenses/THIRD_PARTY_NOTICES.md"
+      },
+      {
+        "from": "third_party/rhwp/LICENSE",
+        "to": "licenses/rhwp-MIT.txt"
+      },
+      {
+        "from": "licenses/rhwp-0.7.6-THIRD_PARTY_LICENSES.md",
+        "to": "licenses/rhwp-0.7.6-THIRD_PARTY_LICENSES.md"
+      },
+      {
+        "from": "public/fonts/licenses",
+        "to": "licenses/fonts",
+        "filter": [
+          "**/*"
+        ]
+      }
+    ]
   }
 }

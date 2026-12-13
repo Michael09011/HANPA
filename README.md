@@ -71,4 +71,4 @@ HANPA는 [edwardkim/rhwp](https://github.com/edwardkim/rhwp)의 HWP 에디터 �
 
 ## 라이선스
 
-MIT
+HANPA 자체 코드는 [MIT](LICENSE)입니다. rhwp 엔진과 글꼴 등 외부 구성 요소에는 각자의 라이선스가 적용됩니다. [서드파티 고지](THIRD_PARTY_NOTICES.md)를 확인하세요. 앱 번들에는 `Contents/Resources/licenses/` 경로로 HANPA 및 rhwp의 라이선스 고지가 포함됩니다.
