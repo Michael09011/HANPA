@@ -72,6 +72,9 @@
 
 | 파일명 | 폰트명 | 라이선스 | 출처 |
 |--------|--------|---------|------|
-| Cafe24Ssurround-v2.0.woff2 | 카페24 써라운드 | 무료 배포 | Cafe24 |
-| Cafe24Supermagic-Regular-v1.0.woff2 | 카페24 슈퍼매직 | 무료 배포 | Cafe24 |
-| Happiness-Sans-*.woff2 (4종) | 행복고딕 | 무료 배포 | 행복나눔 |
+| Cafe24Ssurround-v2.0.woff2 | 카페24 써라운드 | 번들·재배포에는 저작권 안내 및 라이선스 전문 필요 | [카페24](https://fonts.cafe24.com/) · [공식 재배포 안내](https://support.cafe24.com/hc/ko/articles/18532855372569) |
+| Cafe24Supermagic-Regular-v1.0.woff2 | 카페24 슈퍼매직 | 같은 카페24 배포 조건 적용 | [카페24](https://fonts.cafe24.com/) |
+| `Happiness-Sans-{Regular,Bold,Title}.woff2`, `HappinessSansVF.woff2` | 해피니스 산스 | 공식 화면용 다운로드에 첨부된 라이선스 PDF 확인 필요 | [현대백화점](https://thehyundaifont.com/) |
+| `LatinModernMath-Regular.woff2` | Latin Modern Math | 파일 메타데이터상 GUST Font License | [CTAN Latin Modern Math](https://ctan.org/pkg/lm-math) |
+
+이 표는 출처 확인용입니다. 재배포 전에 실제 배포하는 글꼴별로 출처, 정확한 파일 버전 및 필수 저작권 고지가 포함되었는지 확인하세요.
